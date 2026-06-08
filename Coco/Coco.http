@@ -1,0 +1,6 @@
+@Coco_HostAddress = http://localhost:5267
+
+GET {{Coco_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
